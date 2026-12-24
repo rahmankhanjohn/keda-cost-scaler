@@ -1,5 +1,10 @@
 # KEDA Cost Scaler
 
+[![Go Version](https://img.shields.io/github/go-mod/go-version/rahmankhanjohn/keda-cost-scaler)](https://github.com/rahmankhanjohn/keda-cost-scaler)
+[![License](https://img.shields.io/github/license/rahmankhanjohn/keda-cost-scaler)](LICENSE)
+[![Release](https://img.shields.io/github/v/release/rahmankhanjohn/keda-cost-scaler)](https://github.com/rahmankhanjohn/keda-cost-scaler/releases)
+[![Build](https://img.shields.io/github/actions/workflow/status/rahmankhanjohn/keda-cost-scaler/ci.yml)](https://github.com/rahmankhanjohn/keda-cost-scaler/actions)
+
 A [KEDA](https://keda.sh/) external metric scaler that scales based on **cost metrics** from OpenCost or Prometheus.
 
 ## Why this exists
