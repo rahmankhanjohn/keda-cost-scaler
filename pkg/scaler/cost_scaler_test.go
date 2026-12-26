@@ -42,12 +42,12 @@ func TestNewCostScaler(t *testing.T) {
 		{
 			name: "valid metadata",
 			meta: &CostMetadata{
-				QueryEndpoint:   "http://localhost:9090",
-				Query:           "sum(cost)",
-				CostThreshold:   50.0,
-				ActivationCost:  5.0,
-				Namespace:       "default",
-				GroupBy:         "namespace",
+				QueryEndpoint:  "http://localhost:9090",
+				Query:          "sum(cost)",
+				CostThreshold:  50.0,
+				ActivationCost: 5.0,
+				Namespace:      "default",
+				GroupBy:        "namespace",
 			},
 			wantErr: false,
 		},

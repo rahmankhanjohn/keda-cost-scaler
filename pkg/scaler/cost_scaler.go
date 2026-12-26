@@ -96,9 +96,9 @@ func NewCostScaler(metadata *CostMetadata, logger logr.Logger) (*costScaler, err
 	}
 
 	return &costScaler{
-		metadata:    metadata,
-		httpClient:  &http.Client{Timeout: defaultTimeout},
-		logger:      logger,
+		metadata:   metadata,
+		httpClient: &http.Client{Timeout: defaultTimeout},
+		logger:     logger,
 	}, nil
 }
 
