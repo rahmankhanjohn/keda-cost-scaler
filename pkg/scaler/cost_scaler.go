@@ -283,10 +283,6 @@ func (s *costScaler) hasRabbitMQMode() bool {
 
 // fetchRabbitMQQueueInfo fetches queue depth and consumer count from RabbitMQ management API
 func (s *costScaler) fetchRabbitMQQueueInfo(ctx context.Context) (int64, int64, error) {
-	// Default values
-	queueDepth := int64(0)
-	consumerCount := int64(0)
-
 	// Build the management API URL
 	vhost := s.metadata.RabbitMQVhost
 	if vhost == "" {
