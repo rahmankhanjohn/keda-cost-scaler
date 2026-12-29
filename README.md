@@ -17,6 +17,16 @@ Inspired by the "build from your own problem" philosophy — the people who get 
 
 The scaler queries a cost endpoint (OpenCost API or Prometheus) using a PromQL query, sums the cost values, and exposes them as a KEDA external metric. The Horizontal Pod Autoscaler (HPA) then scales based on the cost value.
 
+### This repo is the engine. The recipes live in [keda-cost-kit](https://github.com/rahmankhanjohn/keda-cost-kit).
+
+| | Here (keda-cost-scaler) | [keda-cost-kit](https://github.com/rahmankhanjohn/keda-cost-kit) |
+|---|---|---|
+| What it is | The gRPC external scaler binary — deploy it | ScaledObject recipes, Grafana dashboard, FinOps guardrails — copy them |
+| Contains | Go source, configuration reference | Runnable YAML: cost ceiling, consumer density, GPU spend gate |
+| You need it | Always (it serves the metric) | When wiring recipes on top |
+
+Start with the kit's [quickstart](https://github.com/rahmankhanjohn/keda-cost-kit#quickstart-3-minutes) — it includes the deployment manifest for this scaler plus the recipes that consume it.
+
 ## Configuration
 
 | Flag | Env | Default | Description |
